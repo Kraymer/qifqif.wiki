@@ -1,0 +1,32 @@
+How it works
+------------
+
+On first run, qifqif starts with no configuration file and prompt you to enter
+a category and corresponding keyword(s) for each transaction it reads.
+
+The mapping between a category and its keywords is saved in a json file that 
+builds up upon the time, and allow qifqif to tag always more transaction 
+automatically.
+
+What is a category?
+-------------------
+
+Each transaction block of a QIF file can contain a category line (see `QIF 
+specification`_), such lines are identified by a leading `L` character.
+
+Example of a transaction block with a category line:
+
+   | !Type:Bank  
+   | D06/12/2014  
+   | T-565.00
+   | CARTE 31/12/2014 Ducasse Plaza Athénée
+   | LRestaurant
+   | ^
+
+.. _QIF specification: http://money.mvps.org/articles/qifspecification.aspx
+
+Matches
+-------
+
+Audit mode
+----------
