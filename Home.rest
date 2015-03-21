@@ -40,3 +40,7 @@ Because of this inner working, you're prompted to enter a match after entering a
 
 Audit mode
 ----------
+
+Use the ``-a``switch to activate *audit mode*.
+In audit mode, qifqif stops at each transaction even when a category is already entered. 
+Use that mode to edit an existing category or its match.
