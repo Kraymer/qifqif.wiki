@@ -8,8 +8,8 @@ The mapping between a category and its keywords is saved in a json file that
 builds up upon the time, and allow qifqif to tag always more transaction 
 automatically.
 
-What is a category?
--------------------
+What is a category (and why use them)?
+---------------------------------
 
 Each transaction block of a QIF file can contain a category line (see `QIF 
 specification`_), such lines are identified by a leading `L` character.
@@ -23,7 +23,12 @@ Example of a transaction block with a category line:
    | LRestaurant
    | ^
 
+Depending on which accounting software you use, the category will be imported with other information (date, amount and payee) when performing qif import.  
+
+For example, if you use your account names as categories, `Gnucash`_ will be able to automatically assign your imported transactions to the correct accounts, making the import process painless.
+
 .. _QIF specification: http://money.mvps.org/articles/qifspecification.aspx
+.. _GnuCash: http://www.gnucash.org/
 
 Matches
 -------
