@@ -36,7 +36,7 @@ Matches
 qifqif assign a category to a transaction by searching for keywords in the payee line.
 Because of this inner working, you're prompted to enter a match after entering a category. Match must composed of successive (full) words contained in the payee line.
 
-.. image:: docs/match_colors.png
+.. image:: https://github.com/Kraymer/qifqif/blob/master/docs/match_colors.png
 
 Audit mode
 ----------
