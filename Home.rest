@@ -33,5 +33,9 @@ For example, if you use your account names as categories, `Gnucash`_ will be abl
 Matches
 -------
 
+qifqif assign a category to a transaction by searching for keywords in the payee line.
+Because of this inner working, you're prompted to enter a match after entering a category. Match must composed of successive (full) words contained in the payee line.
+
+
 Audit mode
 ----------
