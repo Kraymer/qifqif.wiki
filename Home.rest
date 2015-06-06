@@ -44,3 +44,10 @@ Audit mode
 Use the ``-a`` switch to activate *audit mode*.
 In audit mode, qifqif stops at each transaction even when a category is already entered. 
 Use that mode to edit an existing category or its match.
+
+Power user tips
+---------------
+
+- Multiple runs workflow: automatic saves on <kbd>Ctrl+C</kbd> allow you to import large files in multiple runs and drop the task whenever you're bored to resume it later.
+- Use <kbd>Ctrl+D</kbd> to exit brutally and discard all changes. 
+- Enter an empty string match if you don't want to store a match for current transaction
