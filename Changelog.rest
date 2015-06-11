@@ -1,4 +1,5 @@
-### v.0.3.0
+v.0.3.0
+-------
 
 - fix stdout in bash mode: only new qif content is printed
 - improve qif files parsing by skipping useless lines
