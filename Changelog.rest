@@ -4,8 +4,8 @@ v.0.3.2
 - perform edits in fullscreen mode
 - don't read/write destination file in dry-run mode. fix #26
 - use longest match when multiple matches to choose from. fix #24 
-- terminate file with '\n'
-- terminate last transaction with '^'. fix #25
+- terminate file with ``\n``
+- terminate last transaction with ``^``. fix #25
 - remove empty lines from generated .qif
 - fix error trying to remove a tag not present in cache. fix #22
 - decode user inputs using terminal locale
