@@ -5,7 +5,7 @@ On first run, qifqif starts with no configuration file and prompt you to enter
 a category and corresponding keyword(s) for each transaction it reads.
 
 The mapping between a category and its keywords is saved in a json file that 
-builds up upon the time, and allow qifqif to tag always more transaction 
+builds up upon the time, and allow qifqif to tag always more transactions 
 automatically.
 
 What is a category (and why use them)?
@@ -34,7 +34,7 @@ Matches
 -------
 
 qifqif assign a category to a transaction by searching for keywords in the payee line.
-Because of this inner working, you're prompted to enter a match after entering a category. Match must composed of successive (full) words contained in the payee line.
+Because of this inner working, you're prompted to enter a match after entering a category. Match must be composed of successive (full) words contained in the payee line.
 
 .. image:: https://github.com/Kraymer/qifqif/blob/master/docs/match_colors.png
 
