@@ -30,13 +30,43 @@ For example, if you use your account names as categories, `Gnucash`_ will be abl
 .. _QIF specification: http://money.mvps.org/articles/qifspecification.aspx
 .. _GnuCash: http://www.gnucash.org/
 
-Matches
--------
+Tagging transactions
+--------------------
 
-qifqif assign a category to a transaction by searching for keywords in the payee line.
+Matching full words of payee line (default)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+By default qifqif assign a category to a transaction by searching for keywords in the payee line.
 Because of this inner working, you're prompted to enter a match after entering a category. Match must be composed of successive (full) words contained in the payee line.
 
-.. image:: https://github.com/Kraymer/qifqif/blob/master/docs/match_colors.png
+Advanced matchings
+^^^^^^^^^^^^^^^^^^
+
+Default matching on payee line has some limitations that arise when considering advanced use cases, amongst them :
+
+- no easy way to store different categories/match pairings for different users 
+- impossible to store partial matches 
+- substring matching is not efficient for fields like amount or date
+
+Hence, it's possible to define advanced matching rule that overrides the default payee search behaviour by typing ``Enter`` when presented with the first match prompt.
+
+Matching characters on any field
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This empty input gives you access to an advanced two-steps prompt where you are
+first asked to enter a field and then a substring to search on this 
+field content. 
+Unlike default full words payee search, the substring is used as-is thus
+enabling creation of rules based on partial word match. 
+
+The two-steps prompt is repeated so you can combine rules on multiple fields.
+``Enter`` no char at prompt to stop it and validate the set of rules.
+
+Regex on any field
+^^^^^^^^^^^^^^^^^^
+
+Append a ``*`` character to the field name entered at first prompt to switch 
+second prompt to regex mode.
 
 Audit mode
 ----------
