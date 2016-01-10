@@ -1,0 +1,1 @@
+Go read the docs at [http://qifqif.readthedocs.org/en/latest/](http://qifqif.readthedocs.org/en/latest/).
