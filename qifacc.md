@@ -28,5 +28,3 @@ For example, in *Gnucash*, such a csv file is obtained by clicking *File > Expor
       -d {,,;}, --delimiter {,,;}
                             csv delimiter
       --dry-run             dry-run mode: just print instead of writing file
-      -s CHARACTER, --split_at CHARACTER
-                            strip part of account name preceding this character
