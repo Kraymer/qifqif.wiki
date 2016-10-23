@@ -10,17 +10,23 @@ For example, in *Gnucash*, such a csv file is obtained by clicking *File > Expor
 
 ## Usage
 
-    usage: qifacc [-h] [-d] [-f] [-i] CSV_ACCOUNTS_FILE    
+    usage: qifacc.py [-h] [-c CONFIG] [-d {,,;}] [--dry-run] [-s CHARACTER]
+                     CSV_FILE FIELD    
 
-    Init .qifqif.json file by importing categories from an accounts list in CSV format.
-    Or update .qifqif.json file with missing categories if it already exists.   
+    Init/update qifqif categories json file by importing an accounts list in CSV
+    format.    
 
     positional arguments:
-      CSV_ACCOUNTS_FILE     .CSV file to process    
+      CSV_FILE              .CSV accounts file to process
+      FIELD                 index of field to extract    
 
     optional arguments:
       -h, --help            show this help message and exit
-      -d, --dry-run         dry-run mode: just print instead of writing file
-      -f, --field           field that contains the account names to extract
-      -i, --intermediate    create intermediate categories. eg if enabled, an account 'Expenses:Auto' will result
-                            in two categories created
+      -c CONFIG, --config CONFIG
+                            configuration filename to update. DEFAULT:
+                            ~/.qifqif.json
+      -d {,,;}, --delimiter {,,;}
+                            csv delimiter
+      --dry-run             dry-run mode: just print instead of writing file
+      -s CHARACTER, --split_at CHARACTER
+                            strip part of account name preceding this character
